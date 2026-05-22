@@ -3,7 +3,7 @@
 ## Overview
 SQL/PLSQL project simulating Oracle Financial Services Analytical Applications workflows for regulatory reporting, risk management, and ALM analytics.
 
-## Features - KPMG OFSAA Requirements
+## Features 
 - **Regulatory Reporting**: BASEL III, NPA identification, RBI Compliance
 - **Risk Management**: Credit risk categorization, NPA tracking
 - **ALM**: Balance computation procedures for asset liability management
